@@ -1,0 +1,36 @@
+{
+  "name": "gpt-image-bulk-downloader",
+  "version": "0.2.1",
+  "description": "ChatGPT 이미지를 대량 다운로드하고 프롬프트를 PNG 메타데이터에 저장하는 Chrome 확장 프로그램.",
+  "type": "module",
+  "private": false,
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WOOHIEE/gpt-image-bulk-downloader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WOOHIEE/gpt-image-bulk-downloader/issues"
+  },
+  "homepage": "https://github.com/WOOHIEE/gpt-image-bulk-downloader#readme",
+  "keywords": [
+    "chatgpt",
+    "gpt-image",
+    "chrome-extension",
+    "bulk-download",
+    "png-metadata",
+    "prompt-management"
+  ],
+  "scripts": {
+    "audit": "node scripts/store-audit.mjs",
+    "build": "node scripts/build-dist.mjs",
+    "cancel-smoke": "node scripts/cancel-engine-smoke.mjs",
+    "icons": "node scripts/make-icons.mjs",
+    "live-smoke": "node scripts/live-commercial-smoke.mjs",
+    "package": "node scripts/package-release.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
